@@ -1,0 +1,12 @@
+# Dependencies
+node_modules/
+
+# OS and editor
+.DS_Store
+Thumbs.db
+.idea
+.vscode/
+
+# Nested repo metadata (we track files only)
+/startbootstrap-modern-business/.git/
+/administrator/Adminator-admin-dashboard/.git/
